@@ -1,0 +1,9 @@
+{
+  "baseline": {"build": "UA_ENABLE_ADAPTIVE_RUNTIME=OFF", "elapsed_ms": [5937, 5934, 5934], "mean_ms": 5935.00},
+  "adaptive": {"build": "UA_ENABLE_ADAPTIVE_RUNTIME=ON", "elapsed_ms": [7736, 7733, 7734], "mean_ms": 7734.33},
+  "overhead_mean_ms": 1799.33,
+  "overhead_percent": 30.32,
+  "scheduled_wait_ms": 5300,
+  "processing_overhead_isolated": false,
+  "notes": "Same source test and -j2 build family, but the ON resource-governance scenario intentionally rejects three clients while OFF admits them. The wall-clock delta therefore includes scenario behavior and fixed waits (2x1s startup, 10x300ms sampling cadence, 300ms release wait); it is not a pure hot-path overhead measurement. Baseline omits adaptive snapshot fields by design. Adaptive metrics are in adaptive_snapshots.jsonl."
+}

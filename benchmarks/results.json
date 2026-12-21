@@ -1,0 +1,1 @@
+{"benchmark":"localhost_client_server_smoke","repetitions":3,"results":[{"run":1,"elapsed_ms":5940,"status":"6928"},{"run":2,"elapsed_ms":5938,"status":"6924"},{"run":3,"elapsed_ms":5937,"status":"6964"}]}

@@ -1,0 +1,3 @@
+{"run":1,"elapsed_ms":5940,"rss_kb":6928,"snapshot":null,"observation":{"queue_peak":2,"publish_dispatches":23,"max_participants":2}}
+{"run":2,"elapsed_ms":5938,"rss_kb":6924,"snapshot":null,"observation":{"queue_peak":2,"publish_dispatches":23,"max_participants":2}}
+{"run":3,"elapsed_ms":5937,"rss_kb":6964,"snapshot":null,"observation":{"queue_peak":2,"publish_dispatches":23,"max_participants":2}}

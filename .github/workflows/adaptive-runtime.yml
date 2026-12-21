@@ -1,0 +1,13 @@
+name: adaptive-runtime
+on: [push, pull_request]
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S . -B build -G Ninja -DUA_BUILD_EXAMPLES=OFF -DUA_BUILD_UNIT_TESTS=OFF -DUA_ENABLE_ENCRYPTION=OFF -DUA_ENABLE_PUBSUB=OFF -DUA_ENABLE_ADAPTIVE_RUNTIME=ON -DUA_BUILD_ADAPTIVE_TESTS=ON
+      - name: Build
+        run: cmake --build build --parallel 2
+      - name: Test
+        run: ctest --test-dir build --output-on-failure

@@ -1,0 +1,22 @@
+{
+  "repetitions": 3,
+  "adaptive_on": {
+    "elapsed_ms": [7736, 7739, 7740],
+    "mean_elapsed_ms": 7738.33,
+    "rss_kb": [6676, 6688, 6540],
+    "mean_rss_kb": 6634.67,
+    "queue_peak": [2, 2, 2],
+    "publish_dispatches": [27, 27, 27],
+    "max_participants": [2, 2, 2]
+  },
+  "adaptive_off": {
+    "elapsed_ms": [5940, 5938, 5937],
+    "mean_elapsed_ms": 5938.33,
+    "rss_kb": [6928, 6924, 6964],
+    "mean_rss_kb": 6938.67,
+    "queue_peak": [2, 2, 2],
+    "publish_dispatches": [23, 23, 23],
+    "max_participants": [2, 2, 2]
+  },
+  "interpretation": "The always-on observation point reports identical queue peak and participant count under the same test operations. Adaptive adds bounded governance counters and rejects three sessions by design; elapsed time includes fixed waits and that behavior. RSS is process peak in KB from /usr/bin/time -f %M, not build-directory size."
+}

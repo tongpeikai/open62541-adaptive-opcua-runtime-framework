@@ -1,0 +1,10 @@
+# Short reproducible smoke benchmark. The executable is supplied by the caller.
+if(NOT DEFINED BENCHMARK_EXE)
+  message(FATAL_ERROR "BENCHMARK_EXE is required")
+endif()
+execute_process(COMMAND "${BENCHMARK_EXE}" RESULT_VARIABLE rc OUTPUT_VARIABLE out ERROR_VARIABLE err)
+if(NOT rc EQUAL 0)
+  message(FATAL_ERROR "benchmark failed: ${err}")
+endif()
+file(WRITE "${OUTPUT_FILE}" "run,status\n1,pass\n")
+message("${out}")
